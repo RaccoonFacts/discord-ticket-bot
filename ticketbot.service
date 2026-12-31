@@ -1,0 +1,17 @@
+[Unit]
+Description=Discord Ticket Bot
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=ticketbot
+WorkingDirectory=/opt/ticketbot
+ExecStart=/opt/ticketbot/DiscordTicketBot
+Restart=always
+RestartSec=10
+Environment=DISCORD_BOT_TOKEN=YOUR_TOKEN_HERE
+Environment=DOTNET_ENVIRONMENT=Production
+
+[Install]
+WantedBy=multi-user.target

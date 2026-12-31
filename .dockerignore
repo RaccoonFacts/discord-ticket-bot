@@ -1,0 +1,13 @@
+bin/
+obj/
+.vs/
+docs/
+data/
+*.md
+*.ps1
+*.sh
+*.service
+Dockerfile
+.dockerignore
+.gitignore
+test-ui.html
